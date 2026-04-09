@@ -1,0 +1,38 @@
+{
+  "model_type": "XGBoost MultiClass Classifier",
+  "n_classes": 4,
+  "n_features": 17,
+  "feature_names": [
+    "age",
+    "sexe",
+    "caries",
+    "tartre",
+    "gencives_saines",
+    "parodontite",
+    "bruxisme",
+    "diabete",
+    "hypertension",
+    "tabagisme",
+    "alcoolisme",
+    "brossage_quotidien",
+    "fil_dentaire",
+    "visite_annuelle",
+    "implants",
+    "couronnes",
+    "devitalisations"
+  ],
+  "class_names": [
+    "Faible risque (0)",
+    "Mod\u00e9r\u00e9 (1)",
+    "\u00c9lev\u00e9 (2)",
+    "Tr\u00e8s \u00e9lev\u00e9 (3)"
+  ],
+  "accuracy_test": 1.0,
+  "f1_score_test": 0.975,
+  "model_params": {
+    "objective": "multi:softprob",
+    "n_estimators": 500,
+    "max_depth": 8,
+    "learning_rate": 0.1
+  }
+}
